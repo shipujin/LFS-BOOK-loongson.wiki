@@ -2,5 +2,5 @@
 
 目录章节 |  错误  | 纠正 | 贡献者 | 登记日期 | Status
   ---   | ---   | ---  | ---   | ---    | ---
- GRUB   | 请添加loongson版的GRUB如何制作 | 直接用LFS提供的GRUB的源码包编译的话修改的太多 | normal | 2018.3.23 | Fixed
+ GRUB   | 请添加loongson版的GRUB如何制作 | 直接用LFS提供的GRUB的源码包编译的话修改的太多 | [normal](github.com/normal) | 2018.3.23 | Fixed
 
